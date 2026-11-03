@@ -1,2 +1,3 @@
 # Jarvis
-Personal artificial intelligence assistant for Nihal Kamdi7
+
+Personal AI assistant experiments.
